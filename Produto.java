@@ -5,6 +5,7 @@ public class Produto {
     double preco;
 
     int quantidade;
+
     void mostrarDetalhes() {
 
         System.out.println("Produto: " + nome);
